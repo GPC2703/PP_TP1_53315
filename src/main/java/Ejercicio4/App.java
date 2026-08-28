@@ -3,7 +3,7 @@ package Ejercicio4;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Main {
+public class App {
 
     public static List<EventoUniversitario> listaEventos = new ArrayList<EventoUniversitario>();
     public static List<Estudiante> estudiantes = new ArrayList<Estudiante>();

@@ -2,9 +2,8 @@ package Ejercicio1;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Scanner;
 
-public class Main {
+public class App {
 
     public static List<EventoUniversitario> listaEventos = new ArrayList<EventoUniversitario>();
 

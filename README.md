@@ -14,8 +14,8 @@ Carrera: Ingenieria en Sistemas
 - Intellij IDEA (Ultimate o Community)
 
 ## Como clonar e importar en Intellij IDEA
-Paso 1. Clonar el repositorio: 
+1. Clonar el repositorio: 
 HTTPS: `git clone https://github.com/GPC2703/PP_TP1_53315.git`
-Paso 2. Abrir IntelliJ IDEA
-Paso 3. Esperar a que IntelliJ importe el proyecto y descargue todas las dependencias que necesita.
+2. Abrir IntelliJ IDEA
+3. Esperar a que IntelliJ importe el proyecto y descargue todas las dependencias que necesita.
 

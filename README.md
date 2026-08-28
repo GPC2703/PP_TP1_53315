@@ -9,9 +9,9 @@ Carrera: Ingenieria en Sistemas
 
 
 ## Lo que se necesita
-. Java 17 o alguna version superior (recomendable Java 17)
-. Maven
-. Intellij IDEA (Ultimate o Community)
+- Java 17 o alguna version superior (recomendable Java 17)
+- Maven
+- Intellij IDEA (Ultimate o Community)
 
 ## Como clonar e importar en Intellij IDEA
 Paso 1. Clonar el repositorio: 

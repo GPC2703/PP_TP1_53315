@@ -1,6 +1,6 @@
-Alumno: Gabriel Castillo
-Legajo: 53315
-Carrera: Ingenieria en Sistemas
+- Alumno: Gabriel Castillo
+- Legajo: 53315
+- Carrera: Ingenieria en Sistemas
 
 ## En este repositorio esta:
 - Captura de salida por consola de la ejecucion de un ejercicio

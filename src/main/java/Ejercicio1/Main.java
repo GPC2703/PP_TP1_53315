@@ -12,7 +12,7 @@ public class Main {
     public static void main(String[] args) {
         //a
         System.out.println("Creando eventos...");
-        Ejercicio1.EventoUniversitario evento1 = new Ejercicio1.EventoUniversitario("Gabo", "Joda", 5000, false);
+        Ejercicio1.EventoUniversitario evento1 = new Ejercicio1.EventoUniversitario("Gabo", "Cumpleaños", 5000, false);
         Ejercicio1.EventoUniversitario evento2 = new Ejercicio1.EventoUniversitario("Jorge", "Fiesta", 3000, false);
 
         //b

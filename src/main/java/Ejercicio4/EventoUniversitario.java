@@ -97,6 +97,7 @@ public class EventoUniversitario {
         System.out.println("Actividades:");
         for (Actividad act : this.actividades) {
             act.mostrarIdentificacion();
+            act.mostrarInscripciones();
         }
     }
 }
